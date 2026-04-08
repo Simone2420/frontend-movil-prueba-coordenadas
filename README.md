@@ -35,6 +35,14 @@ npm run reset-project
 
 This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
+## Pruebas Adicionales
+
+### Pantalla de Prueba de GPS (`/test-location`)
+
+Esta aplicación incluye una pantalla de demostración dedicada para probar la funcionalidad y precisión del GPS utilizando la ruta `/test-location`.
+
+**⚠️ Importante:** Debido a las limitaciones de los navegadores web para obtener métricas avanzadas de ubicación (como alta precisión, altitud, rumbo y velocidad), **esta característica solo se puede probar de manera efectiva en dispositivos nativos (Android/iOS) físicos o mediante emuladores**. Probar esta pantalla en el entorno web no proporcionará resultados precisos ni reflejará el comportamiento real del dispositivo.
+
 ## Learn more
 
 To learn more about developing your project with Expo, look at the following resources:
