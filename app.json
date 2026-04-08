@@ -12,6 +12,13 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.frontend.movil",
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AQUI_TU_API_KEY_DE_GOOGLE_MAPS"
+        }
+      },
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -27,6 +34,12 @@
     },
     "plugins": [
       "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Permite a $(PRODUCT_NAME) usar tu ubicación."
+        }
+      ],
       [
         "expo-splash-screen",
         {
