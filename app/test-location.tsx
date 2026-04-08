@@ -19,7 +19,9 @@ export default function TestLocationScreen() {
         return;
       }
 
-      let loc = await Location.getCurrentPositionAsync({});
+      let loc = await Location.getCurrentPositionAsync({
+        accuracy: Location.Accuracy.Highest,
+      });
       setLocation(loc);
     } catch (error) {
       setErrorMsg('Error al obtener la ubicación: ' + (error as Error).message);
@@ -44,8 +46,8 @@ export default function TestLocationScreen() {
 
       {location && (
         <View style={styles.locationContainer}>
-          <Text style={styles.text}>Latitud: {location.coords.latitude.toFixed(6)}</Text>
-          <Text style={styles.text}>Longitud: {location.coords.longitude.toFixed(6)}</Text>
+          <Text style={styles.text}>Latitud: {location.coords.latitude.toFixed(10)}</Text>
+          <Text style={styles.text}>Longitud: {location.coords.longitude.toFixed(10)}</Text>
         </View>
       )}
 
@@ -62,8 +64,8 @@ export default function TestLocationScreen() {
             region={{
               latitude: location.coords.latitude,
               longitude: location.coords.longitude,
-              latitudeDelta: 0.0000005,
-              longitudeDelta: 0.000005,
+              latitudeDelta: 0.005,
+              longitudeDelta: 0.005,
             }}
           >
             <Marker
